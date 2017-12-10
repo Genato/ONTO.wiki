@@ -1,1 +1,3 @@
-**Install** [PostreSQL](https://www.postgresql.org/download/windows/) (ONTO runs on version 9.6 but you can choose whatever version your whant)<br>
+- **Install** [PostreSQL](https://www.postgresql.org/download/windows/) (ONTO runs on version 9.6 but you can choose whatever version your whant) <br>
+- **Install** [pgAdmin](https://www.pgadmin.org/download/pgadmin-4-windows/) (This step is not required but it's recomended) <br>
+- **Install** [Visual Studio](https://www.visualstudio.com/downloads/) (Choose whatever version you want, it's highly recomended when installing to check option "**Web Development**")
