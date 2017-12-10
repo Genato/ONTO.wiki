@@ -1,1 +1,1 @@
-Install [PostreSQL](https://www.postgresql.org/download/windows/) (ONTO runs on version 9.6 but you can choose whatever version your whant)<br>
+**Install** [PostreSQL](https://www.postgresql.org/download/windows/) (ONTO runs on version 9.6 but you can choose whatever version your whant)<br>
